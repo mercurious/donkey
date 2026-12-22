@@ -1,5 +1,7 @@
 # Donkey
 
+Memory: read HANDOFF.md first; record decisions in DECISIONS.md; update both and commit before ending a session (see ~/AGENTS.md § MEMORY).
+
 Donkey sets up Mozilla's unmodified Firefox build as a handheld browser on
 ROCKNIX. It provides a patched wvkbd on-screen keyboard, InputPlumber
 controller profiles, and the Firefox profile defaults.
